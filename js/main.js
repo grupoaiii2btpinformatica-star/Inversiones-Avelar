@@ -213,7 +213,7 @@ document.addEventListener('DOMContentLoaded', () => {
       } catch (err) {
         alertBox.className = 'form-alert error';
         alertBox.style.display = 'block';
-        alertBox.innerHTML = `No se pudo enviar el correo en este momento. Por favor, escríbenos directamente a nuestro WhatsApp: <a href="https://wa.me/50433443305" target="_blank" style="color:var(--color-primary); font-weight:bold;">Clic aquí (+504 3344-3305)</a>`;
+        alertBox.innerHTML = `No se pudo enviar el correo en este momento. Por favor, escríbenos directamente a nuestro WhatsApp: <a href="https://wa.me/50433493305" target="_blank" style="color:var(--color-primary); font-weight:bold;">Clic aquí (+504 3349-3305)</a>`;
       } finally {
         submitBtn.disabled = false;
         submitBtn.textContent = 'Enviar Mensaje';

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.inversionesavelar.com/sitemap.xml
+Sitemap: https://www.inversiones-avelar.com/sitemap.xml
